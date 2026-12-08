@@ -50,4 +50,14 @@ python organizer.py
 ```
 
 5. Enter `yes` when prompted to organize the files.
-6. The
+6. The files will automatically move into their respective category folders.
+
+## Technologies Used
+
+- Python
+- OS Module
+- Shutil Module
+
+## Learning Outcome
+
+This project helped me explore Python automation, file handling, directory management, and working with built-in Python modules.
